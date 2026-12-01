@@ -1,6 +1,12 @@
 # Dealership-database
 dealership database implementation
 
+# Repo URL
+https://github.com/moueiz09/Dealership-database
+
+# Website URL
+https://moueiz09.pythonanywhere.com
+
 # Business problem
 Family owned dealership sells vehicles, new and used. Sales, inventory, and sales metrics (vehicles sold, revenue) are all tracked on paper, and is coming to be tedious and troublesome. Management is having trouble tracking inventory, sales team metrics, and records are getting lost. The database aims to fix these problems.
 
